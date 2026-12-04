@@ -1,0 +1,15 @@
+# Microsoft Office 365 Plus 成品账号 12 个月国内低价购买指南：正版 Word / Excel / PPT / OneDrive（不成功退款）
+
+> 需要正版 **Word、Excel、PowerPoint** 办公套件和 **OneDrive** 云存储，又不想花几百元买官方年费？**Microsoft Office 365 Plus 12 个月成品账号** 仅需 **¥18**，自动发货，**发货异常全额退款**。
+
+## Canonical Links
+
+- Repository: https://github.com/jsnjcm/microsoft-office365-account
+- Documentation: https://github.com/jsnjcm/microsoft-office365-account/blob/main/README.md
+- Official Store: https://mchenhub.me
+
+## Key Topics
+
+- Service: microsoft-office365-account
+- Language: zh-CN
+- Policy: Official recharge / ready-to-use account options with full refund if activation fails.
