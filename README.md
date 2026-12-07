@@ -8,7 +8,7 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| Microsoft Office 365 Plus 成品账号 12 个月 | ¥18.00 | 自动发货 | 12 个月周期，支持桌面端激活 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/489?r=microsoft-office365-account) |
+| Microsoft Office 365 Plus 成品账号 12 个月 | ¥23.00 | 自动发货 | 12 个月周期，支持桌面端激活 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/489?r=microsoft-office365-account) |
 
 > 以上价格与库存以 [官网页面](https://mchen-go.jsnjcm-go.workers.dev/?r=microsoft-office365-account) 实时显示为准。
 
