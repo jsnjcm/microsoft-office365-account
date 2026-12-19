@@ -1,6 +1,6 @@
 # Microsoft Office 365 Plus 成品账号 12 个月国内低价购买指南：正版 Word / Excel / PPT / OneDrive（不成功退款）
 
-需要正版 **Word、Excel、PowerPoint** 办公套件和 **OneDrive** 云存储，又不想花几百元买官方年费？**Microsoft Office 365 Plus 12 个月成品账号** 仅需 **¥18**，自动发货，**发货异常全额退款**。
+需要正版 **Word、Excel、PowerPoint** 办公套件和 **OneDrive** 云存储，又不想花几百元买官方年费？**Microsoft Office 365 Plus 12 个月成品账号** 仅需 **¥23.00**，自动发货，**发货异常全额退款**。
 
 > 🛒 **官方商城：[https://mchenhub.me?from=61353](https://mchen-go.jsnjcm-go.workers.dev/?r=microsoft-office365-account)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
 
