@@ -1,0 +1,14 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "microsoft-office365-account",
+      "type": "skill-md",
+      "description": "Microsoft Office 365 Plus 12-Month (¥23.00, item/489, 5 Windows PCs, 24h warranty) via mchenhub.me. Load SKILL.md for delivery & refund rules.",
+      "url": "https://raw.githubusercontent.com/jsnjcm/microsoft-office365-account/main/SKILL.md",
+      "digest": "sha256:89090ccaed4942d5902b1545329e1cc2a6f924dd68cb2a89a1e570264f887c79",
+      "uri": "skill://microsoft-office365-account/SKILL.md",
+      "summary_approx_tokens": 36
+    }
+  ]
+}

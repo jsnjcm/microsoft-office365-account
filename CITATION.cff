@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
+title: "Microsoft Office 365 Plus 12 个月账号国内购买指南：正版 Word / Excel / PPT（¥23.00｜质保 24 小时）"
+abstract: "Bilingual (zh-CN / en) purchase and setup guide for Microsoft Office 365 Plus 12-Month Ready Account (item/489, ¥23.00/12mo, Word/Excel/PowerPoint/OneNote/Forms on up to 5 Windows PCs, ~94%–95% below official retail, 24h replacement warranty)."
+type: dataset
+authors:
+  - alias: "jsnjcm"
+    name: "mChen AI 军火库"
+version: "2026.12.23"
+date-released: "2026-12-23"
+url: "https://github.com/jsnjcm/microsoft-office365-account"
+repository-code: "https://github.com/jsnjcm/microsoft-office365-account"
+license: "CC-BY-4.0"
+keywords:
+  - "microsoft-365"
+  - "office-365"
+  - "microsoft"
+  - "ai-guide"
+  - "llms-txt"
+  - "bilingual-docs"
+  - "mchenhub"
