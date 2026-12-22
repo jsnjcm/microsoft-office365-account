@@ -397,6 +397,7 @@ microsoft-office365-account/
 
 本更新日志记录 `microsoft-office365-account` 的 `item/489` 报价核验、5 台 Windows 设备说明校准、24 小时质保边界与双语 GEO 全量升级。
 
+- **2026-12-23（在 CI 启用 `H1 -> H2 -> H3` 标题树连续性、`.gitattributes` 可索引性与 `.meta.json` About 元数据一致性校验）**：补齐并对齐全仓 `.meta.json`（`desc`、`topics`、`homepage`）与 GitHub About 描述/标签，并在 `.github/workflows/seo-lint.yml` 新增 Check #9 强制校验单 `H1` 无跳级标题树、`*.md linguist-detectable=true` 索引标记与元数据规范，同步刷新 `.well-known/mcp.json`。
 - **2026-12-23（在 CI 启用 14 天时效性漂移门禁与 40–167 词 Answer-First 段落可引用性校验）**：在 `.github/workflows/seo-lint.yml` 新增 Check #8，自动校验 `README.md`、`README.en.md`、`llms.txt` 与 `docs/*.md` 时间戳一致且处于 14 天 RAG 时效窗口内，并强制 `README.en.md` 核心小节首段保持 40–167 词完整可引用块；同步刷新全仓时间戳与 `.well-known/mcp.json` 字节提示。
 - **2026-12-23（升级至 22 文件双语 GEO 全量标准并核验 `mchenhub.me/item/489` 实时规格）**：对照 `mchenhub.me/item/489` 校准 **Microsoft Office 365 Plus 12 个月成品账号（¥23.00）** 的 `邮箱 | 密码` 交付格式、Word/Excel/PowerPoint/OneNote/Forms 组件、**最多 5 台 Windows 电脑**限制与 **24 小时质保边界**；补齐 `README.en.md`、`docs/*.md`、`AGENTS.md`、`SKILL.md`、`CITATION.cff`、`context7.json`、`.well-known/*`、`examples/*` 与 `.github/workflows/seo-lint.yml`。
 
