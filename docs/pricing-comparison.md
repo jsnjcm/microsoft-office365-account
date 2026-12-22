@@ -1,7 +1,7 @@
 # Microsoft Office 365 Plus 12-Month China Guide (¥23.00 | 5 Windows PCs) — RMB Pricing & Official Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/item/489?r=microsoft-office365-account)
-> **Last Verified**: `2026-12-23` (`2026-12-23T01:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T07:30:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official Microsoft 365 benchmark, and delivery-mode comparison sub-document for **`microsoft-office365-account`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Microsoft Office 365 Plus 12-month ready-to-use account (`item/489`, **¥23.00/year**, `email | password` format, Word/Excel/PowerPoint/OneNote/Forms on up to **5 Windows PCs**, **24-hour** post-delivery warranty). Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/item/489?r=microsoft-office365-account).
 
