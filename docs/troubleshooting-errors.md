@@ -1,7 +1,7 @@
 # Microsoft Office 365 Plus 12-Month China Guide (¥23.00 | 24h Warranty) — Error Troubleshooting & Warranty Rules
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/item/489?r=microsoft-office365-account)
-> **Last Verified**: `2026-12-23` (`2026-12-23T19:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` network check, 24-hour warranty boundary, and refund-rule sub-document for **`microsoft-office365-account`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Microsoft Office 365 Plus 12-month ready account (`item/489`, **¥23.00/year**, `email | password`, up to **5 Windows PCs**), 24-hour warranty verification, and first-login risk boundaries.
 
@@ -20,7 +20,8 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 # Exit codes (../examples/check-proxy-exit.sh | .ps1): 0 = clean residential exit & warp=off; 1 = blocked loc or WARP active
 ```
 
-**Output Interpretation**: `warp=off` with a clean exit exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (use a clean static node or stable local broadband).
+> [!WARNING]
+> **Output Interpretation**: `warp=off` with a clean exit exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (use a clean static node or stable local broadband).
 
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
