@@ -79,8 +79,8 @@
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 30055,
-        "approx_tokens": 7514
+        "bytes": 31607,
+        "approx_tokens": 7902
       },
       {
         "path": "llms-full.txt",

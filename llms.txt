@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-23): Microsoft Office 365 Plus 12 个月成品账号 item/489 (¥23.00/12个月, 5台 Windows 电脑, 24h 质保换号)
 - Policy: Full refund if undelivered; 24h post-delivery replacement warranty; pre-order cancel free to balance or -10% to original payment; buyer mistakes after delivery non-refundable.
-- Last Updated: 2026-12-23T13:30:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-23T05:30:00Z
+- Last Updated: 2026-12-23T19:30:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-23T11:30:00Z
 - Verification Scope: Live mchenhub.me/item/489 RMB pricing (¥23.00), 5 Windows PCs limit, 24h warranty invariants, official retail benchmark (¥398/yr), and HTTP 200 endpoints
 - Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, SEP-2640 io.modelcontextprotocol/skills, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
 
