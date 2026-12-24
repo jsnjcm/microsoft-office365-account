@@ -1,7 +1,7 @@
 # Microsoft Office 365 Plus 12-Month China Guide (¥23.00 | 24h Warranty) — Error Troubleshooting & Warranty Rules
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/item/489?r=microsoft-office365-account)
-> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
+> **Last Verified**: `2026-12-24` (`2026-12-24T19:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` network check, 24-hour warranty boundary, and refund-rule sub-document for **`microsoft-office365-account`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Microsoft Office 365 Plus 12-month ready account (`item/489`, **¥23.00/year**, `email | password`, up to **5 Windows PCs**), 24-hour warranty verification, and first-login risk boundaries.
 
@@ -53,7 +53,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 
 > **所属实体与兼容锚点**：`microsoft-office365-account` · SKU `item/489`（**¥23.00**）· Word / Excel / PPT / OneNote / Forms（Windows）。
 
-核验于 **2026-12-23**，**Microsoft Office 365 Plus 12 个月账号（¥23.00）** 针对 Windows 桌面办公套件优化，收到后请及时核验并做好本地数据备份：
+核验于 **2026-12-24**，**Microsoft Office 365 Plus 12 个月账号（¥23.00）** 针对 Windows 桌面办公套件优化，收到后请及时核验并做好本地数据备份：
 
 | 适用范围 / 组件 | 支持客户端与核心功能 | 推荐环境与防风控措施 | 兼容与质保关键说明 |
 | --- | --- | --- | --- |

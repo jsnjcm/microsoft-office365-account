@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/microsoft-office365-account",
-  "server_version": "2026.12.23",
+  "server_version": "2026.12.24",
   "description": "Bilingual (zh-CN / en) purchase and setup guide for Microsoft Office 365 Plus 12-Month Ready Account (item/489, ¥23.00/year, 5 Windows PCs, ~94%–95% below official retail, 24h replacement warranty).",
   "url": "https://gitmcp.io/jsnjcm/microsoft-office365-account",
   "transport": "http",
@@ -73,20 +73,20 @@
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 17684,
-        "approx_tokens": 4421
+        "bytes": 17932,
+        "approx_tokens": 4483
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 31578,
-        "approx_tokens": 7895
+        "bytes": 32040,
+        "approx_tokens": 8010
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 74534,
-        "approx_tokens": 18634
+        "bytes": 75044,
+        "approx_tokens": 18761
       }
     ],
     "skills": {
